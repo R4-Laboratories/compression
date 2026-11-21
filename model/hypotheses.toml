@@ -2186,3 +2186,68 @@ steps = [198686304, 198707536]
 status = "refuted"
 tick = 22
 statement = "the consolidated portfolio dominates the shipped one on corpus 9b781bfc98404257 with no member larger: 575439 vs 574441 bytes, 198686304 vs 198707536 steps"
+
+[[hypothesis]]
+kappa = "fdfc90252de68100b179e60e6e839d5173cb4fd8163c51d9bb16c3c55fdcd415"
+form = "dominance"
+family = "tiny"
+generator = "drop-context"
+candidate = "435f0e76866171c95cd6c153fed03b1885a54da7cca7d57db99da6991324b8a1"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1609, 1594]
+steps = [454128, 526080]
+status = "refuted"
+tick = 23
+statement = "profile 0x1fdff dominates V03 on family tiny of corpus 9b781bfc98404257: 1609 vs 1594 bytes, 454128 vs 526080 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "3c55dcedc687c75ca02277bc9e09112fdaf50c03de846fbea34215ea7c05b80b"
+form = "dominance"
+family = "other"
+generator = "drop-context"
+candidate = "ecdd0c964484df121baeb742d04813881462f31241db3ac2c67c7f18ac3d1524"
+incumbent = "12649305f20af3beda49ca9825a0180600ee096a9586aac142e8d2cc1863394f"
+bytes = [312021, 312021]
+steps = [31284192, 31284192]
+status = "refuted"
+tick = 23
+statement = "profile 0xfffdf dominates FULL on family other of corpus 9b781bfc98404257: 312021 vs 312021 bytes, 31284192 vs 31284192 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "7729a3038cf6784ea99b5b5bf6dbd40cab741f1ca3e2b4eb5973ad2a0ae164c3"
+form = "dominance"
+family = "tiny"
+generator = "promote"
+candidate = "9848baa820a1d898567196ef72437e54d70c9fbd59ee5e526fd7c4c3d8311e63"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1582, 1594]
+steps = [585648, 526080]
+status = "refuted"
+tick = 23
+statement = "MID dominates V03 on family tiny of corpus 9b781bfc98404257: 1582 vs 1594 bytes, 585648 vs 526080 steps (schedules another portfolio strategy first)"
+
+[[hypothesis]]
+kappa = "5f703ca96440e3fd8113348fcfb9248cfcc05fb2fd9da793dfb75971ff367080"
+form = "dominance"
+family = "other"
+generator = "drop-context"
+candidate = "525ef371d3a603ec7ec3c7f8b21e001921c051c1d8d348245919240537353919"
+incumbent = "12649305f20af3beda49ca9825a0180600ee096a9586aac142e8d2cc1863394f"
+bytes = [312021, 312021]
+steps = [31284192, 31284192]
+status = "refuted"
+tick = 23
+statement = "profile 0xffffd dominates FULL on family other of corpus 9b781bfc98404257: 312021 vs 312021 bytes, 31284192 vs 31284192 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "0ee1a34124b956bece5bd89d8ceafcf9c3efccd2cf857a688981a1e4dad5f518"
+form = "dominance"
+family = "small"
+generator = "drop-context"
+candidate = "88e4fd34222ec0296cd5da95aaf7c934f941609316d5cf7b79a6223bc7b5b317"
+incumbent = "9848baa820a1d898567196ef72437e54d70c9fbd59ee5e526fd7c4c3d8311e63"
+bytes = [3287, 3283]
+steps = [3488992, 6070816]
+status = "refuted"
+tick = 23
+statement = "profile 0x7fffb dominates MID on family small of corpus 9b781bfc98404257: 3287 vs 3283 bytes, 3488992 vs 6070816 steps (drops one input of the incumbent's profile)"
