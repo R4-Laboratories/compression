@@ -3834,6 +3834,123 @@ lanes = 1
 [point.coordinates]
 plasticityHalfLife = 19872
 
+[[point]]
+kappa = "4545fda31d37317d9d6effa4860ead7bb3ff9c902a54f0bf79fa40c51d6be246"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0x7efff"
+lanes = 1
+
+[[point]]
+kappa = "210bcfdbfe2dae3dadb713c705a8baf6732e01ca12b04c31caeb8f01b03733d6"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0xeffff"
+from_state = 2
+lanes = 1
+
+[[point]]
+kappa = "225737381998d0485c3bde27726de8cb99a6724662bb652465f47a914c1988af"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0xf7fff"
+from_state = 2
+lanes = 1
+
+[[point]]
+kappa = "52f895eb2475c725bd4f6fcf5035fe5a0a1e7cf2896f7c8f96732325adfe8733"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0xfffbf"
+from_state = 2
+lanes = 1
+
+[[point]]
+kappa = "890dc541253191a64f2bbebaa6aea6fed4daf944ef758f96ce39581ceaa1ae82"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0xffff7"
+lanes = 1
+
+[[point]]
+kappa = "9b0f04ec9147c8c03e5df38576f6b9f22a9ec98069fe9ae3af362fc40ff5dd7e"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002ffef070000bfff0f0002"
+weights = "010101010f0103010101010101010f01050101010101100101010110010101010101010101010101010101010d050110100201010101010101010101"
+lanes = 1
+
+[[point]]
+kappa = "1f57e48e47d2f122e1ba7b53c20923c319850cb55bba755d0da3a64bc3864baf"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19936
+
+[[point]]
+kappa = "9559703b582cd389427e677590c22c518289a42f31160c5767fcf18d744e2d4b"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19888
+
+[[point]]
+kappa = "f192dc80751fb0e808ca99282deb2c72cf6afd906611f6eabde1be790cf6714f"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19920
+
+[[point]]
+kappa = "eacb7f79e699513cae1b4b0cd8c444e6242fb7fa4c44ffa21e09a18e63d1f702"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19896
+
+[[point]]
+kappa = "f40b2c02f2fb23b2bc4c903002cebd3b7a8c5467dfd5dcf7769bc1945f2b8aa6"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19912
+
+[[point]]
+kappa = "e696289c11b41b0b4ca3f9cab6058ccad48a3721411d246dab26f30340fd4481"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "portfolio"
+strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f0001ffff070001ffff0f0002ffff070002"
+weights = "010101010f0103010101010110010501010101010101011001010101010101010101010101010e0510020101010101010101"
+lanes = 1
+
+[point.coordinates]
+plasticityHalfLife = 19908
+
 [[claim]]
 id = "675e5a8ac1c9dc722ac29ed58c5df1b56f9bc18f1af0e26f861f8e0b16d74ffa"
 form = "closed"
@@ -25669,4 +25786,769 @@ steps = 37506392
 name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
 family = "other"
 bytes = 311425
+steps = 28677176
+
+[[claim]]
+id = "7f103fda617b0bcfa5e97072045637b526df4f284efdc9a9a0d4ee307c067fae"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "4545fda31d37317d9d6effa4860ead7bb3ff9c902a54f0bf79fa40c51d6be246"
+bytes = 577298
+steps = 209860128
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 347
+steps = 76080
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1229
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1674
+steps = 518560
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1598
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41669
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 6281
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212640
+steps = 54554752
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311860
+steps = 28677176
+
+[[claim]]
+id = "f9bd5498827b5d1e81a286c470863d4a9ddf314d4d289364e3762cd8b7e7450f"
+form = "dominance"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "4545fda31d37317d9d6effa4860ead7bb3ff9c902a54f0bf79fa40c51d6be246"
+incumbent = "9848baa820a1d898567196ef72437e54d70c9fbd59ee5e526fd7c4c3d8311e63"
+family = "small"
+
+[[claim]]
+id = "aa80b4299d0911aff42a73075e29dfaf4a8db54141e735c50f8b841fa6df856f"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "210bcfdbfe2dae3dadb713c705a8baf6732e01ca12b04c31caeb8f01b03733d6"
+bytes = 577619
+steps = 265385960
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 273
+steps = 116656
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1325
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1160
+steps = 851920
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1461
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41588
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5968
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212835
+steps = 78422456
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 313009
+steps = 59961368
+
+[[claim]]
+id = "191d19620988dc37fdbd9caaa26860bc9e75c166b0a3fe51ece6868582274c6f"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "210bcfdbfe2dae3dadb713c705a8baf6732e01ca12b04c31caeb8f01b03733d6"
+incumbent = "30a5175842568921879c566394de9da8497056a1c7fe2fc98de87f43d9f2b0ad"
+family = "text"
+
+[[claim]]
+id = "8c5d03543ea2ccc8894c22cab07e63ccea144f0a18ee94a12ac140d64fef98c4"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "225737381998d0485c3bde27726de8cb99a6724662bb652465f47a914c1988af"
+bytes = 577363
+steps = 265385960
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 273
+steps = 116656
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1347
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1160
+steps = 851920
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1454
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41426
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5801
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212794
+steps = 78422456
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 313108
+steps = 59961368
+
+[[claim]]
+id = "53641bea4edddbac839e14e2954f32bdf9f6482afd05355471841520da34f0ce"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "225737381998d0485c3bde27726de8cb99a6724662bb652465f47a914c1988af"
+incumbent = "30a5175842568921879c566394de9da8497056a1c7fe2fc98de87f43d9f2b0ad"
+family = "text"
+
+[[claim]]
+id = "a5ef624cb66dec178036f5ece81cda7ff188550b0f460c19abd9afaca6442496"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "152372b3f01d84d53df3b34bd26f3fe68a1c0f6d0cfce90f799fbc6b459e65d9"
+incumbent = "30a5175842568921879c566394de9da8497056a1c7fe2fc98de87f43d9f2b0ad"
+family = "text"
+
+[[claim]]
+id = "769d390a0b5a0251ca3fe3ed07e6728e0f80fedcfd0041a41678ac9e4d3202a3"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "52f895eb2475c725bd4f6fcf5035fe5a0a1e7cf2896f7c8f96732325adfe8733"
+bytes = 577239
+steps = 265385960
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 273
+steps = 116656
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1342
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1159
+steps = 851920
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1451
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41440
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5719
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212822
+steps = 78422456
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 313033
+steps = 59961368
+
+[[claim]]
+id = "a9fb9be5cf5f8106ee689a49daaf600c79c4001adc38fcff5859010bc904a82c"
+form = "dominance"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "52f895eb2475c725bd4f6fcf5035fe5a0a1e7cf2896f7c8f96732325adfe8733"
+incumbent = "30a5175842568921879c566394de9da8497056a1c7fe2fc98de87f43d9f2b0ad"
+family = "text"
+
+[[claim]]
+id = "b5943827cd93d0486a191a129abc54cc6023e7f95a36e7bf20fba6bf01ccd786"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "890dc541253191a64f2bbebaa6aea6fed4daf944ef758f96ce39581ceaa1ae82"
+bytes = 577922
+steps = 206413416
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 351
+steps = 76080
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1249
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1689
+steps = 481520
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1638
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41751
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 6216
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212682
+steps = 51145080
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 312346
+steps = 28677176
+
+[[claim]]
+id = "3f98372347683926860334d7e6e807cd1350334b4aaa30413a23f5fdd23eb9ae"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "890dc541253191a64f2bbebaa6aea6fed4daf944ef758f96ce39581ceaa1ae82"
+incumbent = "12649305f20af3beda49ca9825a0180600ee096a9586aac142e8d2cc1863394f"
+family = "other"
+
+[[claim]]
+id = "cc915e880dcf9e992598aaae3cf905112cf32ed119bd6be4f978aff601e9a37d"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "9b0f04ec9147c8c03e5df38576f6b9f22a9ec98069fe9ae3af362fc40ff5dd7e"
+bytes = 575433
+steps = 195519832
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 240
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1229
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1040
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1447
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41330
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5719
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212568
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311860
+steps = 28677176
+
+[[claim]]
+id = "2ecd486d2e70345f1f52274da0ce4b1d71bac0a0d3b300c4b1e3065eaa8d57d5"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "9b0f04ec9147c8c03e5df38576f6b9f22a9ec98069fe9ae3af362fc40ff5dd7e"
+incumbent = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+
+[[claim]]
+id = "d20a4799748d095793586b3bc0e180683b511f1571cc896c1a3a148b0ce4499b"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "1f57e48e47d2f122e1ba7b53c20923c319850cb55bba755d0da3a64bc3864baf"
+bytes = 574298
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1333
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5658
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212540
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
+steps = 28677176
+
+[[claim]]
+id = "f91cf147e5bb0ec1d639083a5f2cdac037fcbb75534c0d8788a9c72fa564eb52"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "9559703b582cd389427e677590c22c518289a42f31160c5767fcf18d744e2d4b"
+bytes = 574298
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1333
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5658
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212540
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
+steps = 28677176
+
+[[claim]]
+id = "eaee39ae313c7c586716489325113868bb1080c1a0ff9bd26cd07e435f0ffe79"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "f192dc80751fb0e808ca99282deb2c72cf6afd906611f6eabde1be790cf6714f"
+bytes = 574297
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1333
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5657
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212540
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
+steps = 28677176
+
+[[claim]]
+id = "ed4cb7633f5b1524904b470f89d03d84dea2d8027ceef18b64f5f475a39b020a"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "eacb7f79e699513cae1b4b0cd8c444e6242fb7fa4c44ffa21e09a18e63d1f702"
+bytes = 574298
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1333
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5658
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212540
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
+steps = 28677176
+
+[[claim]]
+id = "0e767f8fe64214fcf111177cf3b08c5e6cd83ef42e4aa84c608bb7fef97cd3f6"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "f40b2c02f2fb23b2bc4c903002cebd3b7a8c5467dfd5dcf7769bc1945f2b8aa6"
+bytes = 574296
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1332
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5657
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212540
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
+steps = 28677176
+
+[[claim]]
+id = "f8aca2121015886df5bdf96d810bce9807e888f63cb2800e8f9fc619477fbe7c"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "e696289c11b41b0b4ca3f9cab6058ccad48a3721411d246dab26f30340fd4481"
+bytes = 574298
+steps = 198707536
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 239
+steps = 121728
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1234
+steps = 509568
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1030
+steps = 888960
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1333
+steps = 5552256
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 40840
+steps = 49456128
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 5657
+steps = 75995328
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212541
+steps = 37506392
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 311424
 steps = 28677176
