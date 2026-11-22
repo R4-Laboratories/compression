@@ -4269,6 +4269,14 @@ strategies = "ffff0f0000ffff0f8000ffff070000ffff078000ffff010000ffff018000ffff0f
 weights = "010101010f0103010101010101100105010101010101010101100101010101010101010101010101010e05010f02010101010101010110"
 lanes = 1
 
+[[point]]
+kappa = "de33422c3a024f7404f24b89c12e04f3c16b3878dff55ee9cdd2c4a87aef5b4c"
+export = "070a75ed5742655a2b3452ebd34b8059671650eadeab8a8625f91b9de7a55867"
+plan = "fixed"
+x86 = false
+profile = "0xfbfff"
+lanes = 1
+
 [[claim]]
 id = "675e5a8ac1c9dc722ac29ed58c5df1b56f9bc18f1af0e26f861f8e0b16d74ffa"
 form = "closed"
@@ -29438,3 +29446,71 @@ receipt = "local"
 corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
 candidate = "e1b9498265a0dae35aa46934ea2a2a9ea66dcda3e5852a77fe8b912d12c306de"
 incumbent = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+
+[[claim]]
+id = "a251acb70361d571d2d90ca9a81ce509be9c341e1bba9fa28b8ab7b2a39c03bb"
+form = "closed"
+status = "proved"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+codec = "de33422c3a024f7404f24b89c12e04f3c16b3878dff55ee9cdd2c4a87aef5b4c"
+bytes = 577533
+steps = 209057472
+
+[[claim.members]]
+name = "crates/uorc/Cargo.toml"
+family = "tiny"
+bytes = 349
+steps = 76080
+
+[[claim.members]]
+name = "crates/uorc/tests/kernel-empty-padded.uorc"
+family = "tiny"
+bytes = 1247
+steps = 488336
+
+[[claim.members]]
+name = "Justfile"
+family = "small"
+bytes = 1678
+steps = 518560
+
+[[claim.members]]
+name = "src/Uorc/Core/RuntimeOpcode.lex.tex"
+family = "small"
+bytes = 1627
+steps = 5320912
+
+[[claim.members]]
+name = "prismpm.lock"
+family = "text"
+bytes = 41719
+steps = 47395456
+
+[[claim.members]]
+name = "src/Uorc/Search/FixedTemplates.lex.tex"
+family = "text"
+bytes = 6210
+steps = 72828856
+
+[[claim.members]]
+name = "standards/nist-sha256/SHA256LongMsg.rsp"
+family = "text"
+bytes = 212682
+steps = 51145080
+
+[[claim.members]]
+name = "validation/product/read-image-core-compatibility/d5a19f2b6d554a5f18506b1111c7ca92b0ce1b61bfee8a9fc243e6c7203f44d3/diagnostic.tar.gz"
+family = "other"
+bytes = 312021
+steps = 31284192
+
+[[claim]]
+id = "5a3e90806e47254ca04fe92294adeca0f864b124a50cb51a0d3a259ff7680a03"
+form = "dominance"
+status = "refuted"
+receipt = "local"
+corpus = "9b781bfc9840425743140cf728a8fbdd2f9f35253eef45371ad328e43662bffd"
+candidate = "de33422c3a024f7404f24b89c12e04f3c16b3878dff55ee9cdd2c4a87aef5b4c"
+incumbent = "12649305f20af3beda49ca9825a0180600ee096a9586aac142e8d2cc1863394f"
+family = "other"
