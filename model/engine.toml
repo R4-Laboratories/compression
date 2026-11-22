@@ -4,8 +4,8 @@
 # is generated from them); [[generator]] weights order the engine's search.
 
 spec = "uorc/engine/1"
-tick = 27
-rule30_state = "0x729495b1e29d1a33"
+tick = 28
+rule30_state = "0x28ffd70b7eb8cbd5"
 
 [[strategy]]
 word = "0x000fffff"
@@ -360,7 +360,7 @@ value = 8
 [[generator]]
 generator = "drop-context"
 family = "text"
-value = 8
+value = 7
 
 [[generator]]
 generator = "add-context"
@@ -638,4 +638,13 @@ minted = 3
 proved = 0
 refuted = 3
 known = 47
+portfolio = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+
+[[tick_record]]
+tick = 28
+outcome = "advanced"
+minted = 1
+proved = 0
+refuted = 1
+known = 53
 portfolio = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"

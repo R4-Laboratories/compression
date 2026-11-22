@@ -2459,3 +2459,16 @@ steps = [459200, 526080]
 status = "refuted"
 tick = 27
 statement = "profile 0x1dfff dominates V03 on family tiny of corpus 9b781bfc98404257: 1601 vs 1594 bytes, 459200 vs 526080 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "4e96486c967677d057e4402a7ae331499008d2d75007f925b31479e850a98550"
+form = "dominance"
+family = "text"
+generator = "drop-context"
+candidate = "d706f843a4b1e605af18515895d8f56b52bf2ee5f716e6f66b2f9035b267c8b2"
+incumbent = "30a5175842568921879c566394de9da8497056a1c7fe2fc98de87f43d9f2b0ad"
+bytes = [260152, 259991]
+steps = [198646768, 207283584]
+status = "refuted"
+tick = 28
+statement = "profile 0xffeff from state 2 dominates FULL from state 2 on family text of corpus 9b781bfc98404257: 260152 vs 259991 bytes, 198646768 vs 207283584 steps (drops one input of the incumbent's profile)"
