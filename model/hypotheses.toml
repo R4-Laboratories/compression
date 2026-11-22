@@ -2407,3 +2407,16 @@ steps = [198707536, 198707536]
 status = "refuted"
 tick = 25
 statement = "the consolidated portfolio dominates the shipped one on corpus 9b781bfc98404257 with no member larger: 575439 vs 574441 bytes, 198707536 vs 198707536 steps"
+
+[[hypothesis]]
+kappa = "19e27c4380148ac795a70da16135058940fdb72aebe82a599850471d502b3481"
+form = "dominance"
+family = "tiny"
+generator = "drop-context"
+candidate = "20139a1c4166c4b9d6129952b3002949842adc35e0a9dc636b72067568a4ec18"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1610, 1594]
+steps = [454128, 526080]
+status = "refuted"
+tick = 26
+statement = "profile 0x1fffb dominates V03 on family tiny of corpus 9b781bfc98404257: 1610 vs 1594 bytes, 454128 vs 526080 steps (drops one input of the incumbent's profile)"
