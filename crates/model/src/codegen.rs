@@ -608,12 +608,21 @@ mod tests {
             ("#scope", "## Scope"),
             ("#claim-boundaries", "## Claim boundaries"),
             ("#evidence-classification", "## Evidence classification"),
-            ("#current-research-dispositions", "## Current research dispositions"),
-            ("#evidence-and-dependency-boundaries", "## Evidence and dependency boundaries"),
+            (
+                "#current-research-dispositions",
+                "## Current research dispositions",
+            ),
+            (
+                "#evidence-and-dependency-boundaries",
+                "## Evidence and dependency boundaries",
+            ),
             ("#research-position", "## Research position"),
             ("#repository-evidence", "## Repository evidence"),
         ] {
-            assert!(readme.contains(&format!("]({label})")), "missing navigation target {label}");
+            assert!(
+                readme.contains(&format!("]({label})")),
+                "missing navigation target {label}"
+            );
             assert!(readme.contains(heading), "missing section {heading}");
         }
     }
