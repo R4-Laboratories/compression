@@ -2355,3 +2355,55 @@ steps = [198686304, 198707536]
 status = "refuted"
 tick = 24
 statement = "the consolidated portfolio dominates the shipped one on corpus 9b781bfc98404257 with no member larger: 575433 vs 574441 bytes, 198686304 vs 198707536 steps"
+
+[[hypothesis]]
+kappa = "8950135b3845cda0f48683469743454b11d58dd54ede0e318ce46713a85c3387"
+form = "exclusion"
+family = "tiny"
+generator = "promote"
+candidate = "411440974eabbf858501da91d2b6992144fd8d705f90ae328b1c0182ea43612b"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1603, 1594]
+steps = [631296, 526080]
+status = "proved"
+tick = 25
+statement = "FULL from state 1 is excluded on family tiny: V03 dominates it"
+
+[[hypothesis]]
+kappa = "9b58bbed8984f42806292de10b0d8d8aae79ff6be0e81204eda920eaca002b70"
+form = "dominance"
+family = "tiny"
+generator = "promote"
+candidate = "afa60891436bcaca6cc276431af48a57d3a11a32be68f87374ab1ae704621e50"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1583, 1594]
+steps = [631296, 526080]
+status = "refuted"
+tick = 25
+statement = "MID from state 1 dominates V03 on family tiny of corpus 9b781bfc98404257: 1583 vs 1594 bytes, 631296 vs 526080 steps (schedules another portfolio strategy first)"
+
+[[hypothesis]]
+kappa = "8e929a8353f5469e1c5e69584699fd755de72c2eff6164eef55b19bbc101742b"
+form = "dominance"
+family = "tiny"
+generator = "promote"
+candidate = "411440974eabbf858501da91d2b6992144fd8d705f90ae328b1c0182ea43612b"
+incumbent = "9ceb37339d9179a4981e9ca9bc4487f10c5c1e45f9b894160aac6687a37dcb33"
+bytes = [1603, 1594]
+steps = [631296, 526080]
+status = "refuted"
+tick = 25
+statement = "FULL from state 1 dominates V03 on family tiny of corpus 9b781bfc98404257: 1603 vs 1594 bytes, 631296 vs 526080 steps (schedules another portfolio strategy first)"
+
+[[hypothesis]]
+kappa = "a47e5fc1367875cab94330c81893c093f9f44b75c2cba54b49fc0415a9e43a9b"
+form = "consolidation"
+family = "all"
+generator = "consolidation"
+candidate = "7ab46d26a232258c5905385c5f94dd2d9f70ecaf953f8fd9b9a190312de3f53f"
+incumbent = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+bytes = [575439, 574441]
+steps = [198707536, 198707536]
+status = "refuted"
+tick = 25
+statement = "the consolidated portfolio dominates the shipped one on corpus 9b781bfc98404257 with no member larger: 575439 vs 574441 bytes, 198707536 vs 198707536 steps"
