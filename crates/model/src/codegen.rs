@@ -358,9 +358,22 @@ pub fn render_readme(graph: &AuthorityGraph) -> String {
         "<!-- Regenerate with `just model-write`; do not edit by hand. -->"
     );
     let _ = writeln!(out);
+    let _ = writeln!(
+        out,
+        "![Illustrative UOR Foundation artwork for UORC compression](assets/readme-banner-PLACEHOLDER.png)"
+    );
+    let _ = writeln!(out);
+    let _ = writeln!(
+        out,
+        "*Illustrative Foundation artwork; project branding has not been approved.*"
+    );
+    let _ = writeln!(out);
     let _ = writeln!(out, "# {}", c.product_name);
     let _ = writeln!(out);
     let _ = writeln!(out, "{}", c.purpose);
+    let _ = writeln!(out);
+    let _ = writeln!(out, "[Status](#current-status) · [Authority](#authority) · [Scope](#scope) · [Claim boundaries](#claim-boundaries) · [Evidence classification](#evidence-classification)");
+    let _ = writeln!(out, "[Research dispositions](#current-research-dispositions) · [Dependency boundaries](#evidence-and-dependency-boundaries) · [Research position](#research-position) · [Repository evidence](#repository-evidence)");
     let _ = writeln!(out);
     let _ = writeln!(out, "## Current status");
     let _ = writeln!(out);
@@ -578,6 +591,30 @@ mod tests {
                 .unwrap()
                 .level = Level::Build;
             assert!(model.check().is_err(), "promoted {id} was accepted");
+        }
+    }
+
+    #[test]
+    fn generated_readme_navigation_and_asset_are_consistent() {
+        let graph = AuthorityGraph::load(&crate::repo_root()).expect("authority graph loads");
+        let readme = render_readme(&graph);
+        assert!(readme.starts_with("<!-- @generated from"));
+        assert!(readme.contains("](assets/readme-banner-PLACEHOLDER.png)"));
+        assert!(!readme.contains(".svg"));
+        assert!(readme.contains(&format!("# {}", graph.charter.product_name)));
+        for (label, heading) in [
+            ("#current-status", "## Current status"),
+            ("#authority", "## Authority"),
+            ("#scope", "## Scope"),
+            ("#claim-boundaries", "## Claim boundaries"),
+            ("#evidence-classification", "## Evidence classification"),
+            ("#current-research-dispositions", "## Current research dispositions"),
+            ("#evidence-and-dependency-boundaries", "## Evidence and dependency boundaries"),
+            ("#research-position", "## Research position"),
+            ("#repository-evidence", "## Repository evidence"),
+        ] {
+            assert!(readme.contains(&format!("]({label})")), "missing navigation target {label}");
+            assert!(readme.contains(heading), "missing section {heading}");
         }
     }
 
