@@ -2485,3 +2485,29 @@ steps = [454128, 526080]
 status = "refuted"
 tick = 29
 statement = "profile 0x1fbff dominates V03 on family tiny of corpus 9b781bfc98404257: 1605 vs 1594 bytes, 454128 vs 526080 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "b40af73bcebb67ccbea5c214b5e00620f68a1a915e03d38fe3f986b26d98b663"
+form = "dominance"
+family = "other"
+generator = "drop-context"
+candidate = "82f4815ce2cfa9414cad900477b41e49ef7f0554a423aaf0f99fb610ad1eb9ee"
+incumbent = "12649305f20af3beda49ca9825a0180600ee096a9586aac142e8d2cc1863394f"
+bytes = [312012, 312021]
+steps = [28677176, 31284192]
+status = "proved"
+tick = 30
+statement = "profile 0xffffe dominates FULL on family other of corpus 9b781bfc98404257: 312012 vs 312021 bytes, 28677176 vs 31284192 steps (drops one input of the incumbent's profile)"
+
+[[hypothesis]]
+kappa = "d39406cc5f95d56d0a27ec2bca588a922df4bb3d2f569d94ad70bcbd90814ef2"
+form = "consolidation"
+family = "all"
+generator = "consolidation"
+candidate = "e1b9498265a0dae35aa46934ea2a2a9ea66dcda3e5852a77fe8b912d12c306de"
+incumbent = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+bytes = [575439, 574441]
+steps = [198707536, 198707536]
+status = "refuted"
+tick = 30
+statement = "the consolidated portfolio dominates the shipped one on corpus 9b781bfc98404257 with no member larger: 575439 vs 574441 bytes, 198707536 vs 198707536 steps"
