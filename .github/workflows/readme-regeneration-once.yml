@@ -1,0 +1,49 @@
+name: README generator one-time branch preparation
+on:
+  push:
+    branches:
+      - docs/readme-generator-uplift-20261122
+permissions:
+  contents: read
+jobs:
+  regenerate:
+    if: github.repository == 'UOR-Foundation/compression' && github.ref == 'refs/heads/docs/readme-generator-uplift-20261122'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact branch
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: true
+          fetch-depth: 0
+      - name: Copy Foundation-approved provisional source byte-for-byte
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          curl --fail --location --show-error --silent --retry 3 --output assets/readme-banner-PLACEHOLDER.png https://raw.githubusercontent.com/UOR-Foundation/.github/b6affb6f22dc1a88a70fed20ba17da21feb1c290/profile/readme-banner-PLACEHOLDER.png
+          test "$(git hash-object assets/readme-banner-PLACEHOLDER.png)" = '29273d499d3891ccc728f10eef601776884e639d'
+          file assets/readme-banner-PLACEHOLDER.png
+      - name: Regenerate and verify inside immutable PrismPM SDK
+        run: |
+          set -euo pipefail
+          image=$(python3 -c 'import json; print(json.load(open("prismpm.lock"))["sdk_image"])')
+          [[ $image =~ ^[a-z0-9.-]+(:[0-9]{1,5})?/[a-z0-9./_-]+@sha256:[0-9a-f]{64}$ ]]
+          docker run --rm --user "$(id -u):$(id -g)" \
+            --volume "$PWD:$PWD" --workdir "$PWD" --env HOME=/tmp \
+            "$image" bash -c 'set -euo pipefail; just model-write; cargo run --locked -q -p xtask -- check-model; cargo test --locked -p repo-model generated_readme_navigation_and_asset_are_consistent'
+          git diff --check
+          test -s README.md
+          grep -Fq 'assets/readme-banner-PLACEHOLDER.png' README.md
+      - name: Commit exact generator output; remove temporary execution workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'uorc-readme-regenerator'
+          git config user.email 'uorc-readme-regenerator@users.noreply.github.com'
+          git add README.md assets/readme-banner-PLACEHOLDER.png
+          git rm .github/workflows/readme-regeneration-once.yml
+          git diff --cached --check
+          git diff --cached --quiet && { echo 'No projection or asset changes were staged' >&2; exit 1; }
+          git commit -m 'docs(readme): commit exact generator projection and local Foundation PNG'
+          git push origin HEAD:refs/heads/docs/readme-generator-uplift-20261122
