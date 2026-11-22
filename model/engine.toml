@@ -4,8 +4,8 @@
 # is generated from them); [[generator]] weights order the engine's search.
 
 spec = "uorc/engine/1"
-tick = 28
-rule30_state = "0x28ffd70b7eb8cbd5"
+tick = 29
+rule30_state = "0x24c07c20e236e7f8"
 
 [[strategy]]
 word = "0x000fffff"
@@ -647,4 +647,13 @@ minted = 1
 proved = 0
 refuted = 1
 known = 53
+portfolio = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
+
+[[tick_record]]
+tick = 29
+outcome = "advanced"
+minted = 1
+proved = 0
+refuted = 1
+known = 57
 portfolio = "49b8f677beaacc9512fbe3f0b3695d0eb59e0413024c5bb2b218945f92e8524d"
