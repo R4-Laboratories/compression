@@ -1,9 +1,16 @@
 <!-- @generated from src/Uorc/Specification.lex.tex and src/Uorc/Registry.lex.tex. -->
 <!-- Regenerate with `just model-write`; do not edit by hand. -->
 
+![Illustrative UOR Foundation artwork for UORC compression](assets/readme-banner-PLACEHOLDER.png)
+
+*Illustrative Foundation artwork; project branding has not been approved.*
+
 # UORC — Universal Object Reference Compression
 
 A lossless compression system whose compressed object is an exact executable Universal Object Reference synthesized under explicit accounting and evidence.
+
+[Status](#current-status) · [Authority](#authority) · [Scope](#scope) · [Claim boundaries](#claim-boundaries) · [Evidence classification](#evidence-classification)
+[Research dispositions](#current-research-dispositions) · [Dependency boundaries](#evidence-and-dependency-boundaries) · [Research position](#research-position) · [Repository evidence](#repository-evidence)
 
 ## Current status
 
