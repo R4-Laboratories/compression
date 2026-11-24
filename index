@@ -1440,6 +1440,10 @@ receipt 6bc5788f5d76b7d0b93bea596b19d1d668ffadd63edfd1c169105f319e5bea48 reprodu
 receipt 5608de9f40bd6d998675743e07a37f6acd38c24a024983d20ac83c0922d8ea4d rest-ubuntu-24.04-arm pass 44993417346 1 0abce3552ae7db427d3eda6bc40468c3e4f6f9b7 never
 receipt 93ab9a4d3edaa576e3443ecb8e1101fec755a4a81b5ecba3ce7c35efdbc2ae7b rest-ubuntu-24.04 pass 44993417346 1 0abce3552ae7db427d3eda6bc40468c3e4f6f9b7 never
 receipt d009da825e273d268da7976ddf0457e3f2f6efa911d9c4e9e8668a5433a36131 varint-ubuntu-24.04 pass 44993417346 1 0abce3552ae7db427d3eda6bc40468c3e4f6f9b7 never
+receipt c568a572e7e9960df0d7dd2ffa6b2b8583f072897c415638c3dbdfa9403a3ebe claims-ubuntu-24.04 pass 45462946039 1 222b25c9117573c9ab0dec1b0678ad4bfdd052a5 never
+receipt b0bf1ad7a939df736240bb7e646b53f98964843b6c816d721045b24a29c49e38 reproducibility-ubuntu-24.04 pass 45462946039 1 222b25c9117573c9ab0dec1b0678ad4bfdd052a5 never
+receipt c770195b41b0a389f4ec97cc3260cdd8244773b5ac8964600daf45c43b882d8a rest-ubuntu-24.04-arm fail 45462946039 1 222b25c9117573c9ab0dec1b0678ad4bfdd052a5 never
+receipt c7a6fe2ae41c1b5a9d0a5e4a112839c34fc3a2ee3946518cd5fd29fba0bb5c98 rest-ubuntu-24.04 fail 45462946039 1 222b25c9117573c9ab0dec1b0678ad4bfdd052a5 never
 weight artifacts-ubuntu-24.04 1
 weight bench 1
 weight claims-ubuntu-24.04 1
@@ -1451,8 +1455,8 @@ weight native-x86_64-unknown-linux-gnu 1
 weight offline 1
 weight pages 1
 weight reproducibility-ubuntu-24.04 1
-weight rest-ubuntu-24.04 1
-weight rest-ubuntu-24.04-arm 1
+weight rest-ubuntu-24.04 2
+weight rest-ubuntu-24.04-arm 2
 weight varint-ubuntu-24.04 1
 weight wasm 1
 seen 43628756709 1
@@ -1938,3 +1942,4 @@ seen 44998759964 1
 seen 44998759889 1
 seen 45462946633 1
 seen 45462946217 1
+seen 45462946039 1
