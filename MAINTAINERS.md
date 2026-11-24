@@ -1,3 +1,4 @@
+<!-- uorc:non-authoritative -->
 # Maintainer directory
 
 Repository: [UOR-Foundation/compression](https://github.com/UOR-Foundation/compression)
