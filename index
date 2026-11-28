@@ -1457,6 +1457,13 @@ receipt cbba8bd682e838fb4362ff0f94a4169eb44c8ce2df04632ae132a22c5c9142a8 claims-
 receipt c954ff1758525a63f53b655d18d62f435df4ca5408a3444cb0dabf3e5ec4f23f reproducibility-ubuntu-24.04 pass 46085881942 1 396ec1524fc834f2182b85468fd3022534f4040c never
 receipt a0453325416f371700342957e1a6abe8673bf81931cb2d97246a83a3c72cd978 rest-ubuntu-24.04-arm fail 46085881942 1 396ec1524fc834f2182b85468fd3022534f4040c never
 receipt 8b45dea64c8bf7b94d998eb0a19d21a6cfa63ee3fe00e2fe9c391c368573f648 rest-ubuntu-24.04 fail 46085881942 1 396ec1524fc834f2182b85468fd3022534f4040c never
+receipt de47017f7292f87963d9b245be4486ea8b571d5ed954e24b47f143079f90f01a claims-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt 64aa650f2c2a148bdde63414e1a33967e35714bc4fa686a540f6b6fb24873065 figures-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt b2ea63d496c59290ea48785b174c86cde17bfb960cb254f55edc71b33de681c0 integrity-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt a8e26aa6adf522b296f3b4f5d84499e13696c0f78a6253bb3274714be0d816fd reproducibility-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt 3f4c4fda68823b293e386bae609f73012779c731ca3f9201c1ed869e05d6ac1e rest-ubuntu-24.04-arm pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt 9809d2c1c313fd1defc7aedf98e91bf929fb83e4844a0983d899047c2206f6f1 rest-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
+receipt f37ad84d29d7fa7f60dd94d78af5db4e3d0289c5fef317be2fe9fb5d4c08c554 varint-ubuntu-24.04 pass 46085910853 1 78ee8bc79580da27f3e35a8461bef7d1abef1666 never
 weight artifacts-ubuntu-24.04 1
 weight bench 1
 weight claims-ubuntu-24.04 1
@@ -1468,8 +1475,8 @@ weight native-x86_64-unknown-linux-gnu 1
 weight offline 1
 weight pages 3
 weight reproducibility-ubuntu-24.04 1
-weight rest-ubuntu-24.04 2
-weight rest-ubuntu-24.04-arm 2
+weight rest-ubuntu-24.04 1
+weight rest-ubuntu-24.04-arm 1
 weight varint-ubuntu-24.04 1
 weight wasm 1
 seen 43628756709 1
@@ -1970,3 +1977,4 @@ seen 46085910860 1
 seen 46085881902 1
 seen 46085910865 1
 seen 46085881942 1
+seen 46085910853 1
